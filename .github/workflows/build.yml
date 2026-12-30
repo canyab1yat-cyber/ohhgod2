@@ -12,5 +12,5 @@ jobs:
       - run: bash gradlew build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: orbital-designator-jar
+          name: orbital-designator2.0-jar
           path: build/libs/*.jar
